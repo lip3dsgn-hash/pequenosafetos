@@ -15,10 +15,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,100;1,9..144,300..700,100&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "O que você sente?", "author": {"@type": "Person", "name": "Laura Drummond"}, "description": "Livro infantil sobre emoções, escrito pela psicóloga Laura Drummond. Clara e Pedro aprendem a reconhecer, nomear e compartilhar o que sentem.", "inLanguage": "pt-BR", "image": "../../img/capa-sente.webp", "offers": [{"@type": "Offer", "name": "E-book", "price": "19.90", "priceCurrency": "BRL", "availability": "https://schema.org/InStock"}, {"@type": "Offer", "name": "Livro físico", "price": "49.90", "priceCurrency": "BRL", "availability": "https://schema.org/InStock"}]}</script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<div class="aviso"><span>A Coleção Pequenos Afetos está chegando.</span> <a href="../../lista-de-espera/">Entre na lista de espera <span aria-hidden="true">→</span></a></div>
+<div class="aviso"><span>A Coleção Pequenos Afetos já está disponível.</span> <a href="../../#livros">Conheça os quatro livros <span aria-hidden="true">→</span></a></div>
 <header class="topo" id="topo">
   <div class="in topo-in">
     <a class="marca" href="../../" aria-label="Laura Drummond, Coleção Pequenos Afetos, página inicial">
@@ -26,7 +27,8 @@
       <span class="marca-col">Coleção<br>Pequenos Afetos</span>
     </a>
     <nav class="menu" id="menu" aria-label="Principal"><ul><li><a href="../../#colecao">A coleção</a></li><li><a href="../../#livros" aria-current="page">Conheça os livros</a></li><li><a href="../../sobre-a-autora/">Sobre a autora</a></li><li><a href="../../#duvidas">Dúvidas frequentes</a></li></ul></nav>
-    <a class="botao botao-p topo-cta" href="../../#livros">Conhecer os livros</a>
+    <a class="botao botao-p topo-cta" href="../../#livros">Comprar agora</a>
+    <button class="sacola-bt" type="button" data-abre-carrinho aria-label="Abrir o carrinho"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="sacola-n" data-cart-n hidden>0</span></button>
     <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menu</span></button>
   </div>
 </header>
@@ -41,16 +43,19 @@
       <h1 id="h1" class="h1 h1-prod" data-words>O que você sente?</h1>
       <p class="sub rev">Dar nome também é compreender.</p>
       <p class="por rev">Por <a href="../../sobre-a-autora/">Laura Drummond</a></p>
-      <form class="compra" data-compra data-slug="o-que-voce-sente" onsubmit="return false" aria-label="Escolha o formato de O que você sente?">
+      <form class="compra" data-compra data-slug="o-que-voce-sente" onsubmit="return false" aria-label="Comprar O que você sente?">
   <fieldset><legend>Escolha o formato</legend>
     <label class="fmt"><input type="radio" name="formato" value="ebook" checked data-preco="19.90"><span class="fmt-n">E-book<small>Versão digital</small></span><span class="fmt-p">R$ 19,90</span></label>
     <label class="fmt"><input type="radio" name="formato" value="fisico" data-preco="49.90"><span class="fmt-n">Livro físico<small>Versão impressa</small></span><span class="fmt-p">R$ 49,90</span></label>
   </fieldset>
   <div class="qtd" hidden><span>Quantidade</span><button type="button" data-q="-1" aria-label="Diminuir">−</button><output aria-live="polite">1</output><button type="button" data-q="1" aria-label="Aumentar">+</button></div>
   <p class="total">Total <strong data-total>R$ 19,90</strong></p>
-  <a class="botao botao-g" data-ir href="../../lista-de-espera/?livro=o-que-voce-sente&formato=ebook">Avise-me no lançamento</a>
-  <p class="nota" data-nota>Acesso digital após a confirmação do pagamento.</p>
-  <p class="nota fase">As vendas ainda não abriram. Deixe seu contato e avisamos você primeiro.</p>
+  <div class="compra-bts"><button class="botao botao-g" type="button" data-comprar>Comprar agora</button><button class="botao botao-l botao-g" type="button" data-adicionar>Adicionar ao carrinho</button></div>
+  <p class="nota" data-nota>Entrega digital: o link de download chega no seu e-mail assim que o pagamento é confirmado.</p>
+  <div class="car-campo" data-frete-box hidden><label for="cep-o-que-voce-sente">Calcular frete</label>
+    <span class="car-linha"><input id="cep-o-que-voce-sente" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" maxlength="9" data-cep><button class="botao botao-p botao-l" type="button" data-calc-frete>Calcular</button></span>
+    <p class="nota" data-frete-msg></p></div>
+  <a class="upsell" href="../../colecao/"><strong>Leve os 4 livros</strong> e economize: coleção digital por R$ 59,90 ou impressa por R$ 169,90 <span aria-hidden="true">→</span></a>
 </form>
     </div>
   </div>
@@ -89,15 +94,23 @@
   </div>
 </section>
 
+<section class="sec ficha-s" aria-labelledby="fi-t">
+  <div class="in ficha-grid">
+    <div><p class="etq rev">Ficha técnica</p><h2 class="h2" id="fi-t" data-words>Detalhes <em>do livro.</em></h2></div>
+    <dl class="ficha rev"><div><dt>Autora</dt><dd>Laura Drummond</dd></div><div><dt>Ilustração</dt><dd><span class=pend>a confirmar</span></dd></div><div><dt>Faixa etária recomendada</dt><dd><span class=pend>a confirmar</span></dd></div><div><dt>Número de páginas</dt><dd><span class=pend>a confirmar</span></dd></div><div><dt>Dimensões do livro</dt><dd><span class=pend>a confirmar</span></dd></div><div><dt>Tipo de acabamento</dt><dd><span class=pend>a confirmar</span></dd></div><div><dt>ISBN</dt><dd><span class=pend>a confirmar</span></dd></div><div><dt>Formato do e-book</dt><dd><span class=pend>a confirmar</span></dd></div></dl>
+  </div>
+</section>
+
 <section class="sec autora compacta" aria-labelledby="au-t">
   <div class="in autora-grid">
     <figure class="autora-foto rev"><img src="../../img/laura.webp" width="1074" height="1400" alt="Laura Drummond, psicóloga e escritora, sorrindo" loading="lazy" decoding="async">
       <span class="selo" aria-hidden="true"><svg class="cor" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21s-8.5-5.3-10.6-10.4C-.2 6.6 2.4 2 6.6 2c2.4 0 4.2 1.4 5.4 3.3C13.2 3.4 15 2 17.4 2c4.2 0 6.8 4.6 5.2 8.6C20.5 15.7 12 21 12 21z"/></svg><svg class="cor" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21s-8.5-5.3-10.6-10.4C-.2 6.6 2.4 2 6.6 2c2.4 0 4.2 1.4 5.4 3.3C13.2 3.4 15 2 17.4 2c4.2 0 6.8 4.6 5.2 8.6C20.5 15.7 12 21 12 21z"/></svg><svg class="cor" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21s-8.5-5.3-10.6-10.4C-.2 6.6 2.4 2 6.6 2c2.4 0 4.2 1.4 5.4 3.3C13.2 3.4 15 2 17.4 2c4.2 0 6.8 4.6 5.2 8.6C20.5 15.7 12 21 12 21z"/></svg></span></figure>
     <div class="autora-txt">
       <p class="etq rev">A autora</p>
-      <h2 class="h2" id="au-t" data-words>Prazer, sou Laura Drummond. <em>Psicóloga e escritora.</em></h2>
-      <p class="lead rev">Da escuta de crianças e famílias nasceu um novo caminho: a literatura infantil. Escrevo para que a criança possa se reconhecer, imaginar e encontrar palavras para aquilo que vive.</p>
-      <div class="acoes rev"><a class="botao" href="../../sobre-a-autora/">Conheça minha trajetória</a><a class="botao botao-l" href="../../#livros">Conheça meus livros</a></div>
+      <h2 class="h2" id="au-t" data-words>Da escuta à escrita: histórias que nasceram de um <em>olhar sensível para a infância.</em></h2>
+      <p class="lead rev">Sou Laura Drummond, psicóloga clínica desde 2005, mestre em Processos Clínicos e escritora.</p>
+      <p class="lead rev">A Coleção Pequenos Afetos nasceu do meu desejo de transformar experiências, sentimentos e descobertas da infância em histórias que aproximem crianças e adultos.</p>
+      <div class="acoes rev"><a class="botao" href="../../sobre-a-autora/">Conheça minha trajetória</a></div>
     </div>
   </div>
 </section>
@@ -140,25 +153,35 @@
   <div class="in">
     <div class="cab "><p class="etq rev">Coleção completa</p><h2 class="h2" id="co-t" data-words>Uma história é <em>só o começo.</em></h2><p class="lead rev">Conheça os quatro livros da Coleção Pequenos Afetos.</p></div>
     <div class="ofertas"><div class="pilha" aria-hidden="true"><span class="livro l0" data-cor="verde"><span class="lombada"></span><img class="capa " src="../../img/capa-cora.webp" width="569" height="803" alt="Capa do livro Cora e o cocô que sabia o caminho" loading="lazy" decoding="async"></span><span class="livro l1" data-cor="rosa"><span class="lombada"></span><img class="capa " src="../../img/capa-medo.webp" width="569" height="803" alt="Capa do livro Quando o medo chega" loading="lazy" decoding="async"></span><span class="livro l2" data-cor="azul"><span class="lombada"></span><img class="capa " src="../../img/capa-casa.webp" width="569" height="803" alt="Capa do livro A casa já não é mais a mesma" loading="lazy" decoding="async"></span><span class="livro l3" data-cor="terracota"><span class="lombada"></span><img class="capa " src="../../img/capa-sente.webp" width="569" height="803" alt="Capa do livro O que você sente?" loading="lazy" decoding="async"></span></div><div class="oferta-par"><div class="oferta rev">
+      <span class="selo-cb">Melhor custo-benefício</span>
       <p class="oferta-n">Coleção digital</p><p class="oferta-d">4 livros digitais</p>
       <p class="oferta-p"><s>R$ 79,60</s> <strong>R$ 59,90</strong></p>
       <p class="eco">Economia de R$ 19,70</p>
-      <a class="botao botao-c" href="../../lista-de-espera/?livro=colecao&formato=digital">Avise-me: coleção digital · R$ 59,90</a>
+      <button class="botao botao-c" type="button" data-add="colecao:digital" data-direto>Comprar coleção digital</button>
       <p class="nota">Acesso digital após a confirmação do pagamento.</p>
     </div><div class="oferta rev destaque">
+      <span class="selo-cb">Melhor custo-benefício</span>
       <p class="oferta-n">Coleção física</p><p class="oferta-d">4 livros impressos</p>
       <p class="oferta-p"><s>R$ 199,60</s> <strong>R$ 169,90</strong></p>
       <p class="eco">Economia de R$ 29,70</p>
-      <a class="botao" href="../../lista-de-espera/?livro=colecao&formato=fisico">Avise-me: coleção física · R$ 169,90</a>
+      <button class="botao" type="button" data-add="colecao:fisico" data-direto>Comprar coleção impressa</button>
       <p class="nota">Frete calculado conforme o endereço de entrega.</p>
-    </div></div></div>
+    </div></div><div class="compara rev">
+      <table><caption>Compare as ofertas</caption>
+        <thead><tr><th scope="col">Oferta</th><th scope="col">Digital</th><th scope="col">Físico</th></tr></thead>
+        <tbody><tr><th scope="row">Livro individual</th><td>R$ 19,90</td><td>R$ 49,90</td></tr>
+        <tr><th scope="row">Combo de dois livros</th><td>R$ 34,90</td><td>R$ 89,90</td></tr>
+        <tr class="melhor"><th scope="row">Coleção completa <span class="selo-cb">Melhor custo-benefício</span></th><td>R$ 59,90</td><td>R$ 169,90</td></tr></tbody>
+      </table>
+      <div class="compara-fim"><p>Prefere escolher duas histórias?</p><a class="botao botao-l" href="../../colecao/#combo">Montar meu combo</a></div>
+    </div></div>
   </div>
 </section>
 
 <section class="sec" aria-labelledby="du-t">
   <div class="in estreito">
     <div class="cab "><p class="etq rev">Dúvidas frequentes</p><h2 class="h2" id="du-t" data-words>Formato, acesso <em>e entrega.</em></h2></div>
-    <div class="faq"><details class="rev"><summary>Qual a diferença entre digital e físico?<span class="mais" aria-hidden="true"></span></summary><p>O digital é um livro eletrônico; o físico é o exemplar impresso.</p></details><details class="rev"><summary>Como recebo meu e-book?<span class="mais" aria-hidden="true"></span></summary><p>Após a confirmação do pagamento, você receberá as instruções de acesso.</p></details><details class="rev"><summary>Posso comprar apenas um livro?<span class="mais" aria-hidden="true"></span></summary><p>Sim. Escolha um título individual ou a coleção completa.</p></details><details class="rev"><summary>Posso utilizar em escolas ou consultórios?<span class="mais" aria-hidden="true"></span></summary><p>As histórias podem integrar o repertório de leitura, respeitando os direitos autorais.</p></details><details class="rev"><summary>Como funciona o envio físico?<span class="mais" aria-hidden="true"></span></summary><p>O frete e o prazo serão informados antes do pagamento, conforme o endereço.</p></details></div>
+    <div class="faq"><details class="rev"><summary>Qual a diferença entre digital e físico?<span class="mais" aria-hidden="true"></span></summary><p>O digital é um livro eletrônico; o físico é o exemplar impresso.</p></details><details class="rev"><summary>Como recebo meu e-book?<span class="mais" aria-hidden="true"></span></summary><p>Assim que o pagamento é confirmado, o link de download chega automaticamente no seu e-mail.</p></details><details class="rev"><summary>Posso comprar livros digitais e impressos juntos?<span class="mais" aria-hidden="true"></span></summary><p>Sim. Você pode juntar títulos e formatos diferentes no mesmo pedido.</p></details><details class="rev"><summary>Posso comprar apenas um livro?<span class="mais" aria-hidden="true"></span></summary><p>Sim. Escolha um título individual ou a coleção completa.</p></details><details class="rev"><summary>Posso utilizar em escolas ou consultórios?<span class="mais" aria-hidden="true"></span></summary><p>As histórias podem integrar o repertório de leitura, respeitando os direitos autorais.</p></details><details class="rev"><summary>Como funciona o envio físico?<span class="mais" aria-hidden="true"></span></summary><p>O frete e o prazo aparecem antes do pagamento, conforme o seu CEP. Depois do envio, você recebe o código de rastreio por e-mail.</p></details></div>
   </div>
 </section>
 
@@ -168,16 +191,19 @@
     <div class="prod-info">
       <h2 class="h2" id="fp-t" data-words>O que você sente?</h2>
       <p class="sub rev">Dar nome também é compreender.</p>
-      <form class="compra" data-compra data-slug="o-que-voce-sente" onsubmit="return false" aria-label="Escolha o formato de O que você sente?">
+      <form class="compra" data-compra data-slug="o-que-voce-sente" onsubmit="return false" aria-label="Comprar O que você sente?">
   <fieldset><legend>Escolha o formato</legend>
     <label class="fmt"><input type="radio" name="formato2" value="ebook" checked data-preco="19.90"><span class="fmt-n">E-book<small>Versão digital</small></span><span class="fmt-p">R$ 19,90</span></label>
     <label class="fmt"><input type="radio" name="formato2" value="fisico" data-preco="49.90"><span class="fmt-n">Livro físico<small>Versão impressa</small></span><span class="fmt-p">R$ 49,90</span></label>
   </fieldset>
   <div class="qtd" hidden><span>Quantidade</span><button type="button" data-q="-1" aria-label="Diminuir">−</button><output aria-live="polite">1</output><button type="button" data-q="1" aria-label="Aumentar">+</button></div>
   <p class="total">Total <strong data-total>R$ 19,90</strong></p>
-  <a class="botao botao-g" data-ir href="../../lista-de-espera/?livro=o-que-voce-sente&formato=ebook">Avise-me no lançamento</a>
-  <p class="nota" data-nota>Acesso digital após a confirmação do pagamento.</p>
-  <p class="nota fase">As vendas ainda não abriram. Deixe seu contato e avisamos você primeiro.</p>
+  <div class="compra-bts"><button class="botao botao-g" type="button" data-comprar>Comprar agora</button><button class="botao botao-l botao-g" type="button" data-adicionar>Adicionar ao carrinho</button></div>
+  <p class="nota" data-nota>Entrega digital: o link de download chega no seu e-mail assim que o pagamento é confirmado.</p>
+  <div class="car-campo" data-frete-box hidden><label for="cep2-o-que-voce-sente">Calcular frete</label>
+    <span class="car-linha"><input id="cep2-o-que-voce-sente" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" maxlength="9" data-cep><button class="botao botao-p botao-l" type="button" data-calc-frete>Calcular</button></span>
+    <p class="nota" data-frete-msg></p></div>
+  <a class="upsell" href="../../colecao/"><strong>Leve os 4 livros</strong> e economize: coleção digital por R$ 59,90 ou impressa por R$ 169,90 <span aria-hidden="true">→</span></a>
 </form>
     </div>
   </div>
@@ -189,20 +215,66 @@
       <img src="../../img/logo-laura-branco.png" width="1382" height="493" alt="Laura Drummond, psicologia e afeto" loading="lazy">
       <p>Coleção Pequenos Afetos. Pequenas histórias para grandes sentimentos.</p>
     </div>
-    <div><h2 class="rod-t">Os livros</h2><ul><li><a href="../../livros/cora-e-o-coco/">Cora e o cocô que sabia o caminho</a></li><li><a href="../../livros/quando-o-medo-chega/">Quando o medo chega</a></li><li><a href="../../livros/a-casa-ja-nao-e-mais-a-mesma/">A casa já não é mais a mesma</a></li><li><a href="../../livros/o-que-voce-sente/">O que você sente?</a></li></ul></div>
+    <div><h2 class="rod-t">Os livros</h2><ul><li><a href="../../livros/cora-e-o-coco/">Cora e o cocô que sabia o caminho</a></li><li><a href="../../livros/quando-o-medo-chega/">Quando o medo chega</a></li><li><a href="../../livros/a-casa-ja-nao-e-mais-a-mesma/">A casa já não é mais a mesma</a></li><li><a href="../../livros/o-que-voce-sente/">O que você sente?</a></li><li><a href="../../colecao/">Coleção completa</a></li></ul></div>
     <div><h2 class="rod-t">A autora</h2><ul>
       <li><a href="../../sobre-a-autora/">Sobre Laura Drummond</a></li>
-      <li><a href="https://www.instagram.com/laura.drummond_/" target="_blank" rel="noopener">Instagram @laura.drummond_</a></li>
-      <li><a href="../../lista-de-espera/">Lista de espera</a></li></ul></div>
-    <div><h2 class="rod-t">Informações</h2><ul>
-      <li><a href="../../colecao/">Coleção completa</a></li>
-      <li><a href="../../#duvidas">Dúvidas frequentes</a></li>
-      <li><a href="../../privacidade/">Política de privacidade</a></li></ul></div>
+      <li><a href="https://www.instagram.com/laura.drummond_/" target="_blank" rel="noopener">Instagram @laura.drummond_</a></li></ul>
+      <h2 class="rod-t rod-t2">Ajuda</h2><ul>
+      <li><a href="../../atendimento/">Atendimento ao cliente</a></li>
+      <li><a href="../../#duvidas">Dúvidas frequentes</a></li></ul></div>
+    <div><h2 class="rod-t">Políticas</h2><ul><li><a href="../../privacidade/">Política de privacidade</a></li><li><a href="../../politica-de-compra/">Política de compra</a></li><li><a href="../../politica-de-entrega/">Política de entrega</a></li><li><a href="../../trocas-e-devolucoes/">Troca e devolução</a></li><li><a href="../../termos-de-uso/">Termos de uso</a></li></ul></div>
   </div>
-  <div class="in rod-fim"><span>© <span data-ano>2026</span> Laura Drummond. Textos e ilustrações protegidos por direitos autorais.</span></div>
+  <div class="in rod-fim"><span>© <span data-ano>2026</span> Laura Drummond. Textos e ilustrações protegidos por direitos autorais.</span><span>Responsável comercial: razão social e CNPJ a informar</span></div>
 </footer>
-<div class="barra-mobile"><a class="botao" href="#comprar">Escolher o formato</a></div>
-<script>window.PA={"fase": "pre", "endpoint": "", "livros": {"cora-e-o-coco": "Cora e o coc\u00f4 que sabia o caminho", "quando-o-medo-chega": "Quando o medo chega", "a-casa-ja-nao-e-mais-a-mesma": "A casa j\u00e1 n\u00e3o \u00e9 mais a mesma", "o-que-voce-sente": "O que voc\u00ea sente?"}};</script>
+<div class="barra-mobile"><a class="botao" href="#comprar">Comprar agora</a></div>
+<dialog class="carrinho" id="carrinho" aria-labelledby="car-t">
+  <div class="car-in">
+    <div class="car-cab"><h2 class="h4" id="car-t" data-car-titulo>Seu carrinho</h2><button class="car-x" type="button" data-fecha-carrinho aria-label="Fechar o carrinho">×</button></div>
+    <div class="car-corpo" data-passo-car="itens">
+      <div class="car-vazio" data-car-vazio><p>Seu carrinho está vazio.</p><a class="botao" href="../../#livros" data-fecha-carrinho>Conhecer os livros</a></div>
+      <ul class="car-lista" data-car-lista></ul>
+      <div class="car-resumo" data-car-resumo>
+        <div class="car-campo" data-frete-car hidden><label for="car-cep">Calcular frete</label>
+          <span class="car-linha"><input id="car-cep" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" maxlength="9" data-cep><button class="botao botao-p botao-l" type="button" data-calc-frete>Calcular</button></span>
+          <p class="nota" data-frete-msg></p></div>
+        <div class="car-campo"><label for="car-cupom">Cupom de desconto</label>
+          <span class="car-linha"><input id="car-cupom" autocapitalize="characters" data-cupom><button class="botao botao-p botao-l" type="button" data-aplicar-cupom>Aplicar</button></span>
+          <p class="nota" data-cupom-msg></p></div>
+        <dl class="car-tot">
+          <div><dt>Subtotal</dt><dd data-car-sub></dd></div>
+          <div data-car-desc-l hidden><dt>Desconto</dt><dd data-car-desc></dd></div>
+          <div data-car-frete-l hidden><dt>Frete</dt><dd>calculado no pagamento</dd></div>
+          <div class="car-total"><dt>Total</dt><dd data-car-total></dd></div>
+        </dl>
+        <button class="botao botao-g" type="button" data-finalizar>Finalizar compra</button>
+      </div>
+    </div>
+    <form class="car-corpo form" data-passo-car="dados" novalidate hidden>
+      <p class="lead">Para onde enviamos seu pedido?</p>
+      <label>Nome completo<input name="nome" autocomplete="name" required><span class="erro" hidden>Escreva seu nome.</span></label>
+      <label>E-mail<input name="email" type="email" autocomplete="email" required><span class="erro" hidden>Escreva um e-mail válido.</span></label>
+      <p class="nota" data-so-dig>Os e-books chegam neste e-mail.</p>
+      <div class="car-end" data-endereco hidden>
+        <label>CEP<input name="cep" inputmode="numeric" autocomplete="postal-code" maxlength="9" data-req-fis><span class="erro" hidden>Informe o CEP.</span></label>
+        <label>Endereço<input name="endereco" autocomplete="street-address" data-req-fis><span class="erro" hidden>Informe o endereço.</span></label>
+        <div class="car-2"><label>Número<input name="numero" data-req-fis><span class="erro" hidden>Informe o número.</span></label><label>Complemento <small>(opcional)</small><input name="complemento"></label></div>
+        <div class="car-2"><label>Cidade<input name="cidade" autocomplete="address-level2" data-req-fis><span class="erro" hidden>Informe a cidade.</span></label><label>Estado<input name="uf" autocomplete="address-level1" maxlength="2" data-req-fis><span class="erro" hidden>UF.</span></label></div>
+      </div>
+      <dl class="car-tot"><div class="car-total"><dt>Total</dt><dd data-car-total2></dd></div></dl>
+      <button class="botao botao-g" type="submit">Ir para o pagamento</button>
+      <button class="car-voltar" type="button" data-voltar-car>← Voltar ao carrinho</button>
+    </form>
+    <div class="car-corpo car-ok" data-passo-car="ok" hidden tabindex="-1">
+      <p class="etq">Pedido confirmado</p>
+      <h2 class="h2">Obrigada! Seu pedido <em data-ok-cod></em> foi recebido.</h2>
+      <ul class="car-passos" data-ok-passos></ul>
+      <p class="nota demo" data-ok-demo>Modo demonstração: nenhum pagamento foi feito. Quando a plataforma de pagamento for ligada, esta etapa abre o pagamento.</p>
+      <button class="botao" type="button" data-fecha-carrinho>Continuar navegando</button>
+    </div>
+  </div>
+</dialog>
+<div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+<script>window.PA={"p": "../../", "checkout": "", "cupons": {}, "itens": {"cora-e-o-coco:ebook": {"nome": "Cora e o cocô que sabia o caminho", "fmt": "E-book", "preco": 19.9, "dig": 1, "capa": "img/capa-cora.webp"}, "cora-e-o-coco:fisico": {"nome": "Cora e o cocô que sabia o caminho", "fmt": "Livro físico", "preco": 49.9, "dig": 0, "capa": "img/capa-cora.webp"}, "quando-o-medo-chega:ebook": {"nome": "Quando o medo chega", "fmt": "E-book", "preco": 19.9, "dig": 1, "capa": "img/capa-medo.webp"}, "quando-o-medo-chega:fisico": {"nome": "Quando o medo chega", "fmt": "Livro físico", "preco": 49.9, "dig": 0, "capa": "img/capa-medo.webp"}, "a-casa-ja-nao-e-mais-a-mesma:ebook": {"nome": "A casa já não é mais a mesma", "fmt": "E-book", "preco": 19.9, "dig": 1, "capa": "img/capa-casa.webp"}, "a-casa-ja-nao-e-mais-a-mesma:fisico": {"nome": "A casa já não é mais a mesma", "fmt": "Livro físico", "preco": 49.9, "dig": 0, "capa": "img/capa-casa.webp"}, "o-que-voce-sente:ebook": {"nome": "O que você sente?", "fmt": "E-book", "preco": 19.9, "dig": 1, "capa": "img/capa-sente.webp"}, "o-que-voce-sente:fisico": {"nome": "O que você sente?", "fmt": "Livro físico", "preco": 49.9, "dig": 0, "capa": "img/capa-sente.webp"}, "colecao:digital": {"nome": "Coleção completa · 4 livros", "fmt": "Digital", "preco": 59.9, "dig": 1, "capa": "img/capa-cora.webp"}, "colecao:fisico": {"nome": "Coleção completa · 4 livros", "fmt": "Impressa", "preco": 169.9, "dig": 0, "capa": "img/capa-cora.webp"}}, "combo": {"digital": 34.9, "fisico": 89.9}, "livros": {"cora-e-o-coco": "Cora e o cocô que sabia o caminho", "quando-o-medo-chega": "Quando o medo chega", "a-casa-ja-nao-e-mais-a-mesma": "A casa já não é mais a mesma", "o-que-voce-sente": "O que você sente?"}, "capas": {"cora-e-o-coco": "img/capa-cora.webp", "quando-o-medo-chega": "img/capa-medo.webp", "a-casa-ja-nao-e-mais-a-mesma": "img/capa-casa.webp", "o-que-voce-sente": "img/capa-sente.webp"}};</script>
 <script src="../../assets/site.js" defer></script>
 </body>
 </html>
